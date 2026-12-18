@@ -2,6 +2,8 @@
 
 An interactive 3D book-orbit hero for **Folio Room**, a digital library of design books built with Next.js, React, TypeScript, and Tailwind CSS.
 
+<img width="2608" height="1496" alt="Macbook-Air-localhost" src="https://github.com/user-attachments/assets/ba1b8e08-b184-4316-b4e9-e65b25e642a5" />
+
 ## Features
 
 - **Pure CSS 3D Hardcovers**: Twelve design books rendered with front cover art, hinge crease, specular sheen, endpaper, interior title page, spine, page edges, and dynamic floor shadows.
